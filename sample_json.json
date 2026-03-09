@@ -1,0 +1,93 @@
+{
+  "system_info": {
+    "environment": "development",
+    "version": "2.4.1-beta",
+    "last_sync": "2026-03-10T00:34:47Z",
+    "features_enabled": ["ai_search", "dark_mode", "multi_currency"]
+  },
+  "users": [
+    {
+      "id": "uuid-001",
+      "profile": {
+        "name": "田中 太郎",
+        "role": "administrator",
+        "contact": {
+          "email": "taro.tanaka@example.com",
+          "phone": "+81-90-0000-0000",
+          "social": {
+            "github": "tanaka-dev",
+            "slack": "@taro_t"
+          }
+        }
+      },
+      "settings": {
+        "preferences": {
+          "theme": "system",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "sms": {
+              "enabled": false,
+              "frequency": "daily"
+            }
+          }
+        },
+        "localization": {
+          "timezone": "Asia/Tokyo",
+          "currency": "JPY",
+          "language_code": "ja-JP"
+        }
+      },
+      "activity_summary": {
+        "recent_transactions": [
+          {
+            "transaction_id": "tx-9901",
+            "amount": 15200,
+            "status": "completed",
+            "items": [
+              { "product_id": "p-001", "name": "Wireless Mouse", "category": "peripherals" },
+              { "product_id": "p-005", "name": "USB-C Cable", "category": "cables" }
+            ],
+            "timestamp": "2026-03-09T15:00:00Z"
+          },
+          {
+            "transaction_id": "tx-9905",
+            "amount": 89000,
+            "status": "pending",
+            "items": [
+              { "product_id": "p-102", "name": "Mechanical Keyboard", "category": "peripherals" }
+            ],
+            "timestamp": "2026-03-10T09:30:00Z"
+          }
+        ],
+        "metrics": {
+          "login_count": 142,
+          "total_spent": 1250400,
+          "support_tickets": {
+            "open": 1,
+            "resolved": 12,
+            "last_interaction": "2026-02-28"
+          }
+        }
+      }
+    }
+  ],
+  "global_config": {
+    "api_endpoints": {
+      "auth": "https://api.v2.example.com/v1/auth",
+      "storage": {
+        "provider": "aws-s3",
+        "region": "ap-northeast-1",
+        "bucket_policy": {
+          "public_access": false,
+          "retention_days": 30
+        }
+      }
+    },
+    "security": {
+      "mfa_required": true,
+      "session_timeout": 3600,
+      "allowed_ips": ["192.168.1.1", "10.0.0.0/16"]
+    }
+  }
+}
