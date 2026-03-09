@@ -1,0 +1,7 @@
+.tree {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  padding: 12px 0;
+  overflow: auto;
+  flex: 1;
+}

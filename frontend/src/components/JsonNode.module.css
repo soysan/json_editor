@@ -1,0 +1,146 @@
+/* ---- Row ---- */
+.row {
+  display: flex;
+  align-items: center;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  padding-right: 8px;
+  min-height: 24px;
+  font-family: monospace;
+  font-size: 13px;
+  user-select: none;
+}
+
+.row:hover {
+  background-color: #2a2d2e;
+}
+
+/* Spacer for primitive rows (replaces the toggle button width) */
+.iconSlot {
+  width: 14px;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+/* Collapse / expand toggle */
+.toggleBtn {
+  width: 14px;
+  flex-shrink: 0;
+  display: inline-block;
+  margin-right: 4px;
+  font-size: 10px;
+  color: #aaa;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  line-height: 1;
+}
+
+/* ---- Token colors ---- */
+.key {
+  color: #9cdcfe;
+  cursor: pointer;
+}
+
+.punct {
+  color: #808080;
+}
+
+.bracket {
+  color: #ffd700;
+}
+
+.arrayIndex {
+  color: #808080;
+}
+
+.valueString {
+  color: #ce9178;
+  cursor: pointer;
+}
+
+.valueNumber {
+  color: #b5cea8;
+  cursor: pointer;
+}
+
+.valueBoolean {
+  color: #569cd6;
+  cursor: pointer;
+}
+
+.valueNull {
+  color: #569cd6;
+  cursor: pointer;
+}
+
+.collapseHint {
+  color: #808080;
+  font-size: 12px;
+  margin-left: 2px;
+  cursor: pointer;
+}
+
+/* ---- Actions (shown on row hover via CSS) ---- */
+.actions {
+  display: flex;
+  gap: 2px;
+  margin-left: 6px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.row:hover .actions {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.actionBtn {
+  padding: 1px 5px;
+  border: 1px solid #555;
+  border-radius: 2px;
+  background-color: #3c3c3c;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.actionBtnDanger {
+  background-color: #5a1a1a;
+  color: #ff8888;
+}
+
+/* ---- Inline edit inputs ---- */
+.inlineInput {
+  background: #3c3c3c;
+  border: 1px solid #555;
+  border-radius: 2px;
+  color: #d4d4d4;
+  font-family: monospace;
+  font-size: 13px;
+  padding: 1px 4px;
+  outline: none;
+}
+
+/* ---- Closing bracket row ---- */
+.closeBracket {
+  padding-top: 2px;
+  padding-bottom: 2px;
+  font-family: monospace;
+  font-size: 13px;
+}
+
+/* ---- Add-child form ---- */
+.addChildForm {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-right: 8px;
+  font-family: monospace;
+  font-size: 13px;
+  background-color: #2a2d2e;
+}
