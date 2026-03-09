@@ -1,0 +1,40 @@
+[project]
+name = "json-editor-backend"
+version = "0.1.0"
+description = "JSON Editor Backend API"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-multipart>=0.0.20",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.8.0",
+    "pytest>=8.3.0",
+    "httpx>=0.28.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[tool.uv]
+python-preference = "managed"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B"]
+ignore = ["B008"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# Run with: uv run uvicorn app.main:app --reload
